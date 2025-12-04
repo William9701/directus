@@ -146,7 +146,7 @@ catalog:
   codemirror: 5.65.18
   color: 5.0.2
   commander: 14.0.2
-  content-disposition: 0.5.4
+  content-disposition: 1.0.1
   cookie: 1.0.2
   cookie-parser: 1.4.7
   copyfiles: 2.4.1
