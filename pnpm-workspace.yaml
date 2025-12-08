@@ -68,7 +68,7 @@ catalog:
   '@rollup/plugin-yaml': 4.1.2
   '@shopify/semaphore': 3.1.0
   '@sinclair/typebox': 0.34.41
-  '@sindresorhus/slugify': 2.2.1
+  '@sindresorhus/slugify': 3.0.0
   '@smithy/node-http-handler': 4.4.5
   '@supabase/storage-js': 2.81.0
   '@tinymce/tinymce-vue': 6.3.0
